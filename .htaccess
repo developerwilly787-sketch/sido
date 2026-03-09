@@ -1,0 +1,17 @@
+# Security Improvements
+Options -Indexes
+
+# Protect sensitive files
+<FilesMatch "^\.">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+<FilesMatch "^(config|core|includes)/">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Error Handling
+ErrorDocument 404 /index.php
+ErrorDocument 403 /index.php

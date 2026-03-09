@@ -1,0 +1,3 @@
+# Protect Config and Core
+Order deny,allow
+Deny from all
